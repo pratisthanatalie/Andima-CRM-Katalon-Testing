@@ -39,7 +39,7 @@ WebUI.click(findTestObject('Page_Andima CRM/Record Conversation/Page_Andima CRM/
 WebUI.setText(findTestObject('Page_Andima CRM/Record Conversation/Page_Andima CRM/textarea_Discussion with Mr. Hendra (DSV) regard'), 
     GlobalVariable.textsumvalid)
 
-WebUI.uploadFile(findTestObject('Page_Andima CRM/Record Conversation/Page_Andima CRM/Page_Andima CRM/input_hidden'), 'C:\\Users\\Lenovo\\Downloads\\01 - Cerita Latar dan Bekal Awal - Griya Rejeki new.pdf')
+WebUI.uploadFile(findTestObject('Page_Andima CRM/Record Conversation/Page_Andima CRM/Page_Andima CRM/input_hidden'), 'C:\\Users\\Lenovo\\Downloads\\01 - Cerita Latar dan Bekal Awal - Griya Rejeki.pdf')
 
 WebUI.delay(3)
 

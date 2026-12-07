@@ -40,7 +40,7 @@ WebUI.setText(findTestObject('Page_Andima CRM/Record Conversation/Page_Andima CR
     GlobalVariable.textsumvalid)
 
 WebUI.uploadFile(findTestObject('Page_Andima CRM/Record Conversation/Page_Andima CRM/Page_Andima CRM/Page_Andima CRM/input_hidden'), 
-    'C:\\Users\\Lenovo\\Downloads\\WhatsApp Image 2026-12-02 at 9.52.56 AM.jpeg')
+    'C:\\Users\\Lenovo\\Downloads\\WhatsApp Image 2026-11-12 at 9.01.25 AM.jpeg')
 
 WebUI.delay(10)
 

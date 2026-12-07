@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>TC-005A Validasi Text Summary Lebih dari 25 Karakter</name>
+   <name>pencarian_gagal</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>d78eb2ab-89fd-4e22-9255-6bf96a699236</testCaseGuid>
+   <testCaseGuid>669debec-3fe8-42cb-8870-29e4c0da11a8</testCaseGuid>
 </TestCaseEntity>
